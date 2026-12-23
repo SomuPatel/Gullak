@@ -1,0 +1,15 @@
+{
+  "name": "Gullak – 365-Day Savings Challenge",
+  "short_name": "Gullak",
+  "description": "Save ₹1 to ₹365 in any order and track your progress on this device.",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#08684c",
+  "background_color": "#f5f8f6",
+  "icons": [
+    {"src":"./gullak192.png","sizes":"192x192","type":"image/png","purpose":"any"},
+    {"src":"./gullak512.png","sizes":"512x512","type":"image/png","purpose":"any"}
+  ]
+}
